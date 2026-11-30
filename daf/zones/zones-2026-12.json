@@ -1,0 +1,27 @@
+{
+  "_site": "DAF",
+  "_airport": "DAD",
+  "_month": "2026-12",
+  "_frozen": [
+    "queue-figure",
+    "compare-row1",
+    "queue-note"
+  ],
+  "_frozen_why": "Vung chua con so hang cho da cong bo (60 - 90 min) va dong phu duoi no. Chu site chot 08/10/2026: queue-note giu NGUYEN VAN ban goc, khong doi theo thang.",
+  "_untouched_this_month": [
+    "hero-lead",
+    "intro",
+    "footer-para"
+  ],
+  "hero-bullet": "Korea's Christmas long weekend is 25–27 Dec — skip the queue in 15–20 min",
+  "peak-eyebrow": "December peak — DAD T2",
+  "peak-body": "Vietjet opens a Da Nang–Jakarta route on 20 December, four flights a week on an A321, with the inbound service landing at 19:15. When two or three flights touch down within the same hour, the Terminal 2 immigration hall fills quickly — 60 to 90 minutes.",
+  "faq-night": "From 20 December, Vietjet's new Osaka flight leaves Da Nang at 02:30. Our service is available 24/7 regardless of flight time.",
+  "_base": "daf/home/base.txt -- nen da dong bo moi con so hang cho ve 60-90 phut (chu site chot 08/10/2026).",
+  "_sources": {
+    "korea_christmas": "Giang sinh 25/12/2026 la ngay nghi le quoc gia Han Quoc, roi vao THU SAU -> cuoi tuan 3 ngay 25-27/12. officeholidays.com/countries/south-korea/2026 ghi nguyen van 'Friday | Dec 25 | Christmas Day | National Holiday' va KHONG co ngay bu (luat bu 2023 chi ap dung khi Giang sinh roi vao T7/CN). yourkorea.life bang Long Weekends ghi 'Christmas Day | December 25th - 27th | 3-day weekend'. Day la ngay nghi le DUY NHAT cua Han trong thang 12 - trung voi ket luan thang 11 tu publicholidays.co.kr (dan law.go.kr): le ke tiep sau 9/10 la 25/12. Thu trong tuan kiem lai bang `date -d`.",
+    "vietjet_jakarta": "VJ mo DAD-CGK tu 20/12/2026, 4 chuyen/tuan, A321. AeroRoutes 13/11/2026 (aeroroutes.com/eng/261113-vjnw26dadcgk), lich da khai bao nguyen van: 'VJ951 DAD1050 - 1430CGK 321 x246' va 'VJ950 CGK1530 - 1915DAD 321 x246'. Chuyen vao ha canh DAD 19:15. Ma x246 = tru T3/T5/T7 -> khai thac T2/T4/T6/CN, khop con so 4 chuyen/tuan ma trang ghi. KHONG dua ngay trong tuan len trang (chi AeroRoutes co, chua nguon thu hai).",
+    "vietjet_osaka": "VJ mo DAD-KIX tu 20/12/2026, 4 chuyen/tuan, A321. AeroRoutes 14/08/2026 (aeroroutes.com/eng/260814-vjdec26dadkix), nguyen van: 'VJ922 DAD0230 - 0850KIX 321 x135' va 'VJ923 KIX1010 - 1345DAD 321 x135'. Chuyen di roi DAD 02:30 -- nam trong khung phu thu di (00:00-08:00). Ma x135 = tru T2/T4/T6 -> T3/T5/T7/CN, KHOP voi 3 nguon bao (deeparrival 12/11, alojapan 09/11, travelworldonline 10/11) deu ghi Tue/Thu/Sat/Sun. Gio la gio dia phuong: DAD0230->KIX0850 = 4h20 bay thuc (tru 2h lech mui), KIX1010->DAD1345 = 5h35 nguoc gio -- nhat quan.",
+    "khong_dung": "Thai Airways BKK-DAD 01/12/2026 da dung o thang 11 -> khong lap lai. Vietnam Airlines DAD-SIN hang ngay tu 17/11/2026 (VietnamPlus 23/10 + 18/11) la su kien thang 11, de danh. Moc ket thuc lich mua dong W2026 khong tra duoc nguon chac -> khong dua len trang."
+  }
+}
