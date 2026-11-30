@@ -1,0 +1,21 @@
+{
+  "_site": "SAF",
+  "_airport": "SGN",
+  "_month": "2026-12",
+  "_frozen": [
+    "queue-figure",
+    "compare-row1",
+    "hero-bullet",
+    "queue-note"
+  ],
+  "_frozen_why": "queue-figure va compare-row1: chua con so hang cho da cong bo (60 - 120 min). hero-bullet va queue-note: chu site chot 08/10/2026 giu NGUYEN VAN ban goc, khong doi theo thang.",
+  "_untouched_this_month": [
+    "hero-lead",
+    "intro",
+    "footer-para"
+  ],
+  "_base": "saf/home/base.txt",
+  "peak-eyebrow": "December peak — SGN T2",
+  "peak-body": "Christmas Day falls on Friday 25 December, New Year's Day on Friday 1 January — back-to-back three-day weekends in Seoul and Singapore, the two busiest markets at Ho Chi Minh Airport. The immigration hall runs 60 to 120 minutes.",
+  "faq-night": "This is relevant for many flights at Tan Son Nhat — Jin Air's new daily service from Seoul Incheon, starting 24 December, lands at 01:15, inside the surcharge window. Our service is available 24/7 regardless of flight time."
+}
