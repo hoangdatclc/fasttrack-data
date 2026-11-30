@@ -1,10 +1,10 @@
 {
   "site": "HAF",
-  "month": "2026-11",
+  "month": "2026-12",
   "page_id": 15,
   "host": "hanoiairportfasttrack.com",
   "edit_url": "https://hanoiairportfasttrack.com/wp-admin/post.php?post=15&action=edit",
-  "content_sha256": "0e7664355a1aa61b5474eb2158cffdc4121934df58687cecc02eea99b71bf3bb",
-  "content_bytes": 198094,
-  "generated": "2026-11-03"
+  "content_sha256": "e7532a1188d014fd150bb451f8daa102274cdc1203b217841df77c9cbda0a59c",
+  "content_bytes": 197955,
+  "generated": "2026-12-01"
 }
