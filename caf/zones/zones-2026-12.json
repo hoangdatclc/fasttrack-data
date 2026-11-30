@@ -1,0 +1,28 @@
+{
+  "_site": "CAF",
+  "_airport": "CXR",
+  "_month": "2026-12",
+  "_frozen": [
+    "queue-figure",
+    "compare-row1"
+  ],
+  "_frozen_why": "Vung chua con so hang cho da cong bo (60 - 90 min). Chu site chot 08/10/2026: dong bo toan trang ve 60-90 phut va DONG BANG -- khong dong vao qua cac lan sua thang.",
+  "_untouched_this_month": [
+    "hero-lead",
+    "intro",
+    "footer-para",
+    "hero-bullet"
+  ],
+  "_base": "caf/home/base.txt -- nen da fold sua tay cuoi thang 10 (commit f41a961), 15 anh. Van tay thang 11 khop tuyet doi: sha256 128949e4..., 196078 byte.",
+  "_note_hero_bullet": "KHONG doi thang nay. Text 'winter-charter queue' dang live tu thang 10 van dung: mua charter dong chay Nov-Mar. Du kien Tet Nga 31/12-10/01 da dung o peak-body; nhet vao day nua la lap lai cung mot du kien o hai vung (luat 5). Chi doi 4/10 vung -- luat 2 cho 2-5.",
+  "_facts": {
+    "peak-body": "Tet Nga 2027: nghi LIEN TUC 11 ngay, 31/12/2026 -> 10/01/2027. Chuoi xac minh 4 nguon: (1) Lich san xuat 2027 cua ConsultantPlus ghi nguyen van «новогодние каникулы» для работников продлятся 11 дней - с 31 декабря 2026 года по 10 января 2027 года; (2) 31/12/2026 la ngay nghi do Postanovlenie 1466 ngay 24/09/2025 chuyen 'с воскресенья 4 января на четверг 31 декабря' -- 31/12/2026 DUNG la thu Nam, khop; (3) Ngan hang Trung uong Nga (cbr.ru, cap nhat 22/10/2026) liet ke '31 December - Thursday' la ngay nghi bo sung cua 2026; (4) Meduza 18/09/2026. CANH BAO da tranh duoc: Postanovlenie 1187 ngay 17/09/2026 (lich 2027) cung co dong 'на пятницу 31 декабря' nhung 31/12/2027 moi la thu Sau -- do la 31/12/2027, KHONG phai 2026. Doc nham dong nay la ra sai.",
+    "queue-note": "Cum Han dem khuya, do tren bang den truc tiep 30/11-01/12/2026: 22:30 RF557 Aero K Cheongju - 23:55 TW33 Seoul ICN - 00:55 ZE561 Eastar Seoul ICN - 01:10 7C2303 Jeju Air Seoul ICN. Hai nguon doc lap (airportia + airportsboard) khop o 23:55/00:55/01:10. Khop voi caf-flights-2026-10.json da qua 3 cong kiem ('8 chuyen ha 22:30-00:00, them 2 chuyen sau nua dem').",
+    "faq-night": "Giang sinh 25/12/2026 roi vao thu Sau. 25/12 la ngay nghi le chinh thuc cua Han Quoc (officeholidays, publicholidays.co.kr, Wikipedia 'Day off: yes'). CO Y khong viet 'ky nghi 3 ngay': 26-27/12 chi la cuoi tuan thuong, va publicholidays.co.kr noi ro Han Quoc KHONG co ky nghi Giang sinh dai. Chi viet dung hai dieu kiem chung duoc: la ngay le, va roi vao thu Sau.",
+    "_keyword_fix": "Ban dau peak-body chi co 1 luot 'charter' -> cong bao MAT TU KHOA charter 11->10 (vi queue-note thang 12 khong con chu charter, nen base queue-note 1 + base peak-body 1 phai bu lai du 2 o peak-body). Sua bang cach viet lai peak-body cho co 2 luot 'charter' mot cach tu nhien -- KHONG noi cong, khong tat cong."
+  },
+  "queue-note": "Peak — Korean jets land 22:30 to 01:10",
+  "peak-eyebrow": "December peak — CXR T2",
+  "peak-body": "Cam Ranh is a small terminal serving big aircraft, and Russia — the airport's biggest source market — has an 11-day New Year break this season, 31 December to 10 January. Charter after charter lands through late December, and the T2 hall fills within minutes — 60 to 90 minutes at peak.",
+  "faq-night": "Russian charters and Korean services crowd Cam Ranh's late hours — and Christmas Day, a public holiday in Korea, falls on a Friday this year. We operate 24/7 regardless of flight time."
+}
